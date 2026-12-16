@@ -1,0 +1,31 @@
+{
+  "info": {
+    "_postman_id": "4e56a095-955d-4c80-a4f6-fcbd7dc58660",
+    "name": "LeadBridge",
+    "description": "Starter collection. Add requests as API contracts are implemented.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{authToken}}",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [],
+  "variable": [
+    {
+      "key": "backendUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    },
+    {
+      "key": "authToken",
+      "value": "REPLACE_WITH_TOKEN",
+      "type": "string"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "leadbridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lead capture and business automation platform",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "dev:backend": "npm --prefix backend run dev",
+    "build:backend": "npm --prefix backend run build",
+    "test:backend": "npm --prefix backend run test"
+  }
+}

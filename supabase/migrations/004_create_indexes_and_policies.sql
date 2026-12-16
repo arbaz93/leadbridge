@@ -1,0 +1,1 @@
+-- Scaffold only: add reviewed indexes, constraints, and row-level security policies.
