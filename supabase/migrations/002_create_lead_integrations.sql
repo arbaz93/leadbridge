@@ -1,0 +1,1 @@
+-- Scaffold only: define the per-lead integration status table.

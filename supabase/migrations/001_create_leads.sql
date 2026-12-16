@@ -1,0 +1,1 @@
+-- Scaffold only: define the leads table in a reviewed migration.

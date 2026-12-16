@@ -1,0 +1,1 @@
+-- Scaffold only: define integration attempt history and retry metadata.
